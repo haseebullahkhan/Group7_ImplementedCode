@@ -29,8 +29,8 @@ We used 24 of the 80 FairEval pairs for threshold selection and held out 56 for 
 Use Python 3.12 and Git. Both processed datasets are included. The demo and analysis read saved responses and require no NVIDIA account.
 
 ```sh
-git clone --recurse-submodules https://github.com/haseebullahkhan/CS5316-Project.git
-cd CS5316-Project
+git clone --recurse-submodules https://github.com/haseebullahkhan/Group7_ImplementedCode.git
+cd Group7_ImplementedCode
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
