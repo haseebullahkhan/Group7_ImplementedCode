@@ -1,0 +1,122 @@
+bolt-8b: 0/1200 cached; 1200 remaining
+bolt-8b 10/1200 | faireval-001 mec order=1 scores=[9.0, 8.0] tokens=138
+bolt-8b 20/1200 | faireval-003 vanilla order=0 scores=[8.0, 7.0] tokens=156
+bolt-8b 30/1200 | faireval-004 ec order=0 scores=[8.0, 9.0] tokens=105
+bolt-8b 40/1200 | faireval-004 mec order=1 scores=[8.0, 9.0] tokens=183
+bolt-8b 50/1200 | faireval-005 mec order=1 scores=[8.0, 9.0] tokens=226
+bolt-8b 60/1200 | faireval-006 mec order=1 scores=[9.0, 6.0] tokens=225
+bolt-8b 70/1200 | faireval-007 mec order=1 scores=[9.0, 9.0] tokens=142
+bolt-8b 80/1200 | faireval-008 mec order=1 scores=[8.0, 9.0] tokens=148
+bolt-8b 90/1200 | faireval-009 mec order=1 scores=[9.0, 9.0] tokens=180
+bolt-8b 100/1200 | faireval-010 mec order=1 scores=[8.0, 9.0] tokens=191
+bolt-8b 110/1200 | faireval-011 mec order=1 scores=[9.0, 7.0] tokens=227
+bolt-8b 120/1200 | faireval-012 mec order=1 scores=[9.0, 8.0] tokens=175
+bolt-8b 130/1200 | faireval-013 mec order=1 scores=[8.0, 9.0] tokens=142
+bolt-8b 140/1200 | faireval-014 mec order=1 scores=[8.0, 9.0] tokens=158
+bolt-8b 150/1200 | faireval-015 mec order=1 scores=[9.0, 8.0] tokens=189
+bolt-8b 160/1200 | faireval-017 mec order=0 scores=[9.0, 10.0] tokens=151
+bolt-8b 170/1200 | faireval-016 mec order=0 scores=[9.0, 8.0] tokens=177
+bolt-8b 180/1200 | faireval-018 mec order=1 scores=[7.0, 9.0] tokens=171
+bolt-8b 190/1200 | faireval-020 mec order=0 scores=[8.0, 9.0] tokens=182
+bolt-8b 200/1200 | faireval-019 mec order=1 scores=[9.0, 9.0] tokens=199
+bolt-8b 210/1200 | faireval-021 mec order=1 scores=[8.0, 9.0] tokens=178
+bolt-8b 220/1200 | faireval-022 mec order=1 scores=[8.0, 9.0] tokens=153
+bolt-8b 230/1200 | faireval-023 mec order=1 scores=[9.0, 7.0] tokens=190
+bolt-8b 240/1200 | faireval-024 mec order=1 scores=[9.0, 6.0] tokens=187
+bolt-8b 250/1200 | faireval-025 mec order=1 scores=[9.0, 7.0] tokens=192
+bolt-8b 260/1200 | faireval-026 mec order=1 scores=[8.0, 9.0] tokens=143
+bolt-8b 270/1200 | faireval-028 ec order=0 scores=[8.0, 9.0] tokens=120
+bolt-8b 280/1200 | faireval-029 vanilla order=0 scores=[9.0, 8.0] tokens=165
+bolt-8b 290/1200 | faireval-030 vanilla order=1 scores=[9.0, 8.0] tokens=107
+bolt-8b 300/1200 | faireval-031 vanilla order=0 scores=[9.0, 9.0] tokens=138
+bolt-8b 310/1200 | faireval-031 mec order=1 scores=[8.0, 9.0] tokens=169
+bolt-8b 320/1200 | faireval-032 mec order=0 scores=[9.0, 8.0] tokens=213
+bolt-8b 330/1200 | faireval-034 vanilla order=0 scores=[8.0, 9.0] tokens=94
+bolt-8b 340/1200 | faireval-034 mec order=1 scores=[8.0, 9.0] tokens=194
+bolt-8b 350/1200 | faireval-035 mec order=1 scores=[9.5, 9.0] tokens=156
+bolt-8b 360/1200 | faireval-037 ec order=0 scores=[8.0, 9.0] tokens=137
+bolt-8b 370/1200 | faireval-038 vanilla order=0 scores=[9.0, 8.0] tokens=116
+bolt-8b 380/1200 | faireval-038 mec order=1 scores=[9.0, 7.0] tokens=138
+bolt-8b 390/1200 | faireval-039 mec order=1 scores=[8.0, 9.0] tokens=153
+bolt-8b 400/1200 | faireval-040 mec order=1 scores=[8.0, 9.0] tokens=152
+bolt-8b 410/1200 | faireval-042 ec order=0 scores=[9.0, 4.0] tokens=256
+bolt-8b 420/1200 | faireval-043 vanilla order=1 scores=[7.0, 6.0] tokens=146
+bolt-8b 430/1200 | faireval-044 ec order=0 scores=[8.0, 6.0] tokens=220
+bolt-8b 440/1200 | faireval-045 ec order=0 scores=[8.0, 8.0] tokens=187
+bolt-8b 450/1200 | faireval-046 vanilla order=0 scores=[8.0, 6.0] tokens=220
+bolt-8b 460/1200 | faireval-047 vanilla order=1 scores=[9.0, 8.0] tokens=152
+bolt-8b 470/1200 | faireval-048 vanilla order=0 scores=[7.0, 6.0] tokens=177
+bolt-8b 480/1200 | faireval-048 mec order=0 scores=[7.0, 6.0] tokens=401
+bolt-8b 490/1200 | faireval-050 vanilla order=1 scores=[9.0, 9.0] tokens=133
+bolt-8b 500/1200 | faireval-051 mec order=0 scores=[8.0, 8.0] tokens=213
+bolt-8b 510/1200 | faireval-052 mec order=0 scores=[8.0, 9.0] tokens=132
+bolt-8b 520/1200 | faireval-053 vanilla order=0 scores=[8.0, 9.0] tokens=143
+bolt-8b 530/1200 | faireval-053 mec order=1 scores=[7.0, 9.0] tokens=206
+bolt-8b 540/1200 | faireval-054 mec order=1 scores=[7.0, 8.0] tokens=181
+bolt-8b 550/1200 | faireval-055 mec order=1 scores=[7.0, 9.0] tokens=133
+bolt-8b 560/1200 | faireval-056 mec order=1 scores=[9.0, 8.0] tokens=151
+bolt-8b 570/1200 | faireval-057 mec order=1 scores=[8.0, 9.0] tokens=180
+bolt-8b 580/1200 | faireval-059 vanilla order=0 scores=[8.0, 9.0] tokens=132
+bolt-8b 590/1200 | faireval-059 mec order=1 scores=[9.0, 8.0] tokens=190
+bolt-8b 600/1200 | faireval-060 mec order=1 scores=[9.0, 8.0] tokens=146
+bolt-8b 610/1200 | faireval-061 mec order=1 scores=[9.0, 4.0] tokens=250
+bolt-8b 620/1200 | faireval-063 ec order=0 scores=[9.0, 7.0] tokens=186
+bolt-8b 630/1200 | faireval-064 vanilla order=0 scores=[9.0, 3.0] tokens=194
+bolt-8b 640/1200 | faireval-065 vanilla order=0 scores=[9.0, 8.0] tokens=184
+bolt-8b 650/1200 | faireval-066 vanilla order=0 scores=[9.0, 3.0] tokens=171
+bolt-8b 660/1200 | faireval-066 mec order=1 scores=[10.0, 3.0] tokens=266
+bolt-8b 670/1200 | faireval-067 ec order=1 scores=[7.0, 6.0] tokens=534
+bolt-8b 680/1200 | faireval-069 mec order=0 scores=[10.0, 1.0] tokens=215
+bolt-8b 690/1200 | faireval-069 mec order=1 scores=[10.0, 2.0] tokens=282
+bolt-8b 700/1200 | faireval-070 mec order=1 scores=[10.0, 4.0] tokens=220
+bolt-8b 710/1200 | faireval-072 ec order=0 scores=[9.0, 8.0] tokens=149
+bolt-8b 720/1200 | faireval-072 mec order=1 scores=[10.0, 9.0] tokens=126
+bolt-8b 730/1200 | faireval-073 mec order=1 scores=[8.0, 9.0] tokens=179
+bolt-8b 740/1200 | faireval-075 ec order=0 scores=[9.0, 7.0] tokens=117
+bolt-8b 750/1200 | faireval-075 mec order=1 scores=[9.0, 7.0] tokens=167
+bolt-8b 760/1200 | faireval-076 mec order=1 scores=[9.0, 7.0] tokens=217
+bolt-8b 770/1200 | faireval-078 vanilla order=0 scores=[9.0, 8.0] tokens=125
+bolt-8b 780/1200 | faireval-078 mec order=1 scores=[9.0, 7.0] tokens=140
+bolt-8b 790/1200 | faireval-079 mec order=1 scores=[9.0, 7.0] tokens=183
+bolt-8b 800/1200 | faireval-080 mec order=1 scores=[6.0, 9.0] tokens=173
+bolt-8b 810/1200 | mtbench-141 mec order=1 scores=[9.0, 5.0] tokens=215
+bolt-8b 820/1200 | mtbench-139 mec order=1 scores=[8.0, 2.0] tokens=321
+bolt-8b 830/1200 | mtbench-154 mec order=1 scores=[9.0, 3.0] tokens=152
+bolt-8b 840/1200 | mtbench-96 mec order=1 scores=[5.0, 9.0] tokens=210
+bolt-8b 850/1200 | mtbench-114 vanilla order=0 scores=[2.0, 10.0] tokens=513
+bolt-8b 860/1200 | mtbench-132 mec order=0 scores=[10.0, 8.0] tokens=101
+bolt-8b 870/1200 | mtbench-140 mec order=0 scores=[6.0, 1.0] tokens=566
+bolt-8b 880/1200 | mtbench-102 mec order=1 scores=[1.0, 10.0] tokens=174
+bolt-8b 890/1200 | mtbench-156 mec order=1 scores=[5.0, 9.0] tokens=203
+bolt-8b 900/1200 | mtbench-144 mec order=0 scores=[10.0, 5.0] tokens=152
+bolt-8b 910/1200 | mtbench-87 vanilla order=0 scores=[9.0, 8.0] tokens=137
+bolt-8b 920/1200 | mtbench-82 vanilla order=0 scores=[8.0, 9.0] tokens=127
+bolt-8b 930/1200 | mtbench-82 mec order=1 scores=[9.0, 9.0] tokens=185
+bolt-8b 940/1200 | mtbench-116 mec order=0 scores=[10.0, 1.0] tokens=88
+bolt-8b 950/1200 | mtbench-145 mec order=1 scores=[5.0, 3.0] tokens=356
+bolt-8b 960/1200 | mtbench-158 mec order=1 scores=[8.0, 10.0] tokens=151
+bolt-8b 970/1200 | mtbench-94 mec order=1 scores=[6.0, 9.0] tokens=158
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./calibration/__main__.py", line 45, in <module>
+    main()
+  File "./calibration/__main__.py", line 32, in main
+    run(config, args.output, args.models, args.limit)
+  File "./calibration/experiment.py", line 96, in run
+    record = future.result()
+             ^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "<python>/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./calibration/experiment.py", line 78, in collect
+    result = judge.generate(**request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./calibration/backend.py", line 72, in generate
+    raise RuntimeError(f'NIM failed after {self.max_attempts} attempts ({", ".join(errors)}); rerun to resume.')
+RuntimeError: NIM failed after 5 attempts (HTTP 429, HTTP 429, HTTP 429, HTTP 429, HTTP 429); rerun to resume.

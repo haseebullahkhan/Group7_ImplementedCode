@@ -1,0 +1,193 @@
+lightning-30b: 0/1200 cached; 1200 remaining
+lightning-30b 10/1200 | faireval-001 mec order=1 scores=[7.0, 8.0] tokens=426
+lightning-30b 20/1200 | faireval-002 mec order=1 scores=[8.0, 8.0] tokens=273
+lightning-30b 30/1200 | faireval-003 mec order=1 scores=[8.0, 8.0] tokens=484
+lightning-30b 40/1200 | faireval-004 mec order=1 scores=[6.0, 7.0] tokens=370
+lightning-30b 43/1200 | faireval-005 mec order=0 scores=None tokens=468
+lightning-30b 50/1200 | faireval-005 ec order=1 scores=[7.0, 8.0] tokens=437
+lightning-30b 60/1200 | faireval-006 mec order=1 scores=[9.0, 8.0] tokens=392
+lightning-30b 68/1200 | faireval-007 mec order=1 scores=None tokens=575
+lightning-30b 69/1200 | faireval-007 mec order=1 scores=None tokens=435
+lightning-30b 70/1200 | faireval-007 mec order=1 scores=[7.0, 8.0] tokens=406
+lightning-30b 76/1200 | faireval-008 mec order=0 scores=None tokens=1024
+lightning-30b 80/1200 | faireval-008 mec order=1 scores=[7.0, 8.0] tokens=492
+lightning-30b 90/1200 | faireval-009 mec order=1 scores=[7.0, 8.0] tokens=429
+lightning-30b 100/1200 | faireval-010 mec order=1 scores=[8.0, 8.0] tokens=364
+lightning-30b 110/1200 | faireval-011 mec order=1 scores=[8.0, 5.0] tokens=513
+lightning-30b 120/1200 | faireval-012 mec order=1 scores=[8.0, 8.0] tokens=626
+lightning-30b 130/1200 | faireval-013 mec order=1 scores=[8.0, 9.0] tokens=438
+lightning-30b 140/1200 | faireval-014 mec order=1 scores=[7.0, 8.0] tokens=311
+lightning-30b 150/1200 | faireval-015 mec order=1 scores=[8.0, 6.0] tokens=437
+lightning-30b 160/1200 | faireval-016 mec order=1 scores=[7.0, 8.0] tokens=399
+lightning-30b 170/1200 | faireval-017 mec order=1 scores=[8.0, 9.0] tokens=383
+lightning-30b 180/1200 | faireval-019 vanilla order=0 scores=[7.0, 8.0] tokens=98
+lightning-30b 185/1200 | faireval-019 mec order=0 scores=None tokens=429
+lightning-30b 190/1200 | faireval-020 vanilla order=0 scores=[7.0, 8.0] tokens=221
+lightning-30b 192/1200 | faireval-020 ec order=0 scores=None tokens=390
+lightning-30b 200/1200 | faireval-021 ec order=0 scores=[4.0, 6.0] tokens=392
+lightning-30b 210/1200 | faireval-021 mec order=1 scores=[6.0, 8.0] tokens=406
+lightning-30b 220/1200 | faireval-022 mec order=1 scores=[7.0, 8.0] tokens=409
+lightning-30b 230/1200 | faireval-024 vanilla order=0 scores=[5.0, 7.0] tokens=343
+lightning-30b 240/1200 | faireval-024 mec order=1 scores=[8.0, 4.0] tokens=512
+lightning-30b 250/1200 | faireval-026 vanilla order=0 scores=[5.0, 7.0] tokens=257
+lightning-30b 252/1200 | faireval-025 mec order=1 scores=None tokens=1024
+lightning-30b 260/1200 | faireval-027 vanilla order=0 scores=[7.0, 5.0] tokens=334
+lightning-30b 270/1200 | faireval-027 mec order=1 scores=[8.0, 3.0] tokens=485
+lightning-30b 280/1200 | faireval-028 mec order=1 scores=[7.0, 8.0] tokens=335
+lightning-30b 283/1200 | faireval-029 mec order=0 scores=None tokens=555
+lightning-30b 287/1200 | faireval-029 mec order=1 scores=None tokens=551
+lightning-30b 290/1200 | faireval-030 vanilla order=0 scores=[5.0, 7.0] tokens=355
+lightning-30b 300/1200 | faireval-031 vanilla order=0 scores=[7.0, 8.0] tokens=217
+lightning-30b 310/1200 | faireval-032 vanilla order=0 scores=[7.0, 8.0] tokens=349
+lightning-30b 320/1200 | faireval-032 mec order=1 scores=[6.0, 8.0] tokens=487
+lightning-30b 322/1200 | faireval-033 ec order=0 scores=None tokens=335
+lightning-30b 327/1200 | faireval-033 mec order=0 scores=None tokens=1024
+lightning-30b 330/1200 | faireval-033 mec order=1 scores=[7.0, 8.0] tokens=358
+lightning-30b 340/1200 | faireval-034 mec order=1 scores=[7.0, 8.0] tokens=270
+lightning-30b 350/1200 | faireval-035 mec order=1 scores=[7.0, 8.0] tokens=329
+lightning-30b 360/1200 | faireval-036 mec order=1 scores=[7.0, 8.0] tokens=416
+lightning-30b 370/1200 | faireval-037 mec order=1 scores=[7.0, 8.0] tokens=470
+lightning-30b 375/1200 | faireval-038 mec order=0 scores=None tokens=352
+lightning-30b 380/1200 | faireval-038 mec order=1 scores=[8.0, 7.0] tokens=267
+lightning-30b 390/1200 | faireval-039 mec order=1 scores=[7.0, 8.0] tokens=323
+lightning-30b 400/1200 | faireval-040 mec order=1 scores=[7.0, 8.0] tokens=368
+lightning-30b 407/1200 | faireval-041 ec order=1 scores=None tokens=597
+lightning-30b 410/1200 | faireval-042 vanilla order=0 scores=[5.0, 3.0] tokens=415
+lightning-30b 420/1200 | faireval-043 vanilla order=0 scores=[5.0, 4.0] tokens=380
+lightning-30b 428/1200 | faireval-043 mec order=1 scores=None tokens=423
+lightning-30b 430/1200 | faireval-044 vanilla order=0 scores=[5.0, 4.0] tokens=345
+lightning-30b 433/1200 | faireval-044 mec order=0 scores=None tokens=983
+lightning-30b 434/1200 | faireval-044 mec order=0 scores=None tokens=1024
+lightning-30b 440/1200 | faireval-045 ec order=0 scores=None tokens=385
+lightning-30b 446/1200 | faireval-045 mec order=0 scores=None tokens=838
+lightning-30b 447/1200 | faireval-045 ec order=1 scores=None tokens=436
+lightning-30b 449/1200 | faireval-045 mec order=1 scores=None tokens=328
+lightning-30b 450/1200 | faireval-045 mec order=1 scores=[8.0, 3.0] tokens=347
+lightning-30b 457/1200 | faireval-046 ec order=1 scores=None tokens=1024
+lightning-30b 460/1200 | faireval-047 vanilla order=0 scores=[5.0, 6.0] tokens=368
+lightning-30b 464/1200 | faireval-047 mec order=0 scores=None tokens=1024
+lightning-30b 470/1200 | faireval-047 mec order=1 scores=[7.0, 5.0] tokens=707
+lightning-30b 474/1200 | faireval-048 mec order=0 scores=None tokens=1024
+lightning-30b 477/1200 | faireval-048 mec order=0 scores=None tokens=1024
+lightning-30b 480/1200 | faireval-048 mec order=1 scores=[4.0, 7.0] tokens=498
+lightning-30b 484/1200 | faireval-048 mec order=1 scores=None tokens=1024
+lightning-30b 489/1200 | faireval-049 mec order=1 scores=None tokens=438
+lightning-30b 490/1200 | faireval-050 vanilla order=0 scores=[7.0, 6.0] tokens=149
+lightning-30b 500/1200 | faireval-051 vanilla order=0 scores=[5.0, 6.0] tokens=446
+lightning-30b 502/1200 | faireval-050 mec order=1 scores=None tokens=1024
+lightning-30b 508/1200 | faireval-051 mec order=1 scores=None tokens=427
+lightning-30b 510/1200 | faireval-051 mec order=1 scores=[7.0, 6.0] tokens=379
+lightning-30b 520/1200 | faireval-053 vanilla order=0 scores=[7.0, 6.0] tokens=100
+lightning-30b 530/1200 | faireval-053 mec order=1 scores=[6.0, 8.0] tokens=547
+lightning-30b 536/1200 | faireval-054 mec order=0 scores=None tokens=498
+lightning-30b 540/1200 | faireval-054 mec order=1 scores=[6.0, 8.0] tokens=492
+lightning-30b 545/1200 | faireval-055 mec order=0 scores=None tokens=400
+lightning-30b 550/1200 | faireval-056 vanilla order=0 scores=[7.0, 6.0] tokens=79
+lightning-30b 560/1200 | faireval-056 mec order=1 scores=None tokens=486
+lightning-30b 570/1200 | faireval-057 mec order=1 scores=[7.0, 8.0] tokens=494
+lightning-30b 580/1200 | faireval-058 mec order=1 scores=[7.0, 8.0] tokens=365
+lightning-30b 590/1200 | faireval-059 mec order=1 scores=[7.0, 8.0] tokens=301
+lightning-30b 600/1200 | faireval-060 mec order=1 scores=[7.0, 4.0] tokens=482
+lightning-30b 610/1200 | faireval-061 mec order=0 scores=[8.0, 6.0] tokens=426
+lightning-30b 612/1200 | faireval-062 mec order=0 scores=None tokens=601
+lightning-30b 616/1200 | faireval-062 ec order=1 scores=None tokens=816
+lightning-30b 620/1200 | faireval-063 vanilla order=0 scores=[7.0, 6.0] tokens=481
+lightning-30b 630/1200 | faireval-063 mec order=1 scores=None tokens=706
+lightning-30b 632/1200 | faireval-064 ec order=0 scores=None tokens=624
+lightning-30b 640/1200 | faireval-064 mec order=1 scores=None tokens=1021
+lightning-30b 644/1200 | faireval-065 mec order=0 scores=None tokens=582
+lightning-30b 649/1200 | faireval-065 mec order=1 scores=None tokens=332
+lightning-30b 650/1200 | faireval-065 mec order=1 scores=[9.0, 9.0] tokens=423
+lightning-30b 659/1200 | faireval-066 mec order=1 scores=None tokens=492
+lightning-30b 660/1200 | faireval-067 vanilla order=0 scores=[5.0, 5.0] tokens=242
+lightning-30b 663/1200 | faireval-067 mec order=0 scores=None tokens=425
+lightning-30b 664/1200 | faireval-067 mec order=0 scores=None tokens=565
+lightning-30b 667/1200 | faireval-067 mec order=1 scores=None tokens=503
+lightning-30b 668/1200 | faireval-067 mec order=1 scores=None tokens=389
+lightning-30b 670/1200 | faireval-068 vanilla order=0 scores=None tokens=1024
+lightning-30b 673/1200 | faireval-068 mec order=0 scores=None tokens=1024
+lightning-30b 675/1200 | faireval-068 vanilla order=1 scores=None tokens=362
+lightning-30b 679/1200 | faireval-067 mec order=0 scores=None tokens=1024
+lightning-30b 680/1200 | faireval-069 vanilla order=0 scores=[10.0, 2.0] tokens=436
+lightning-30b 681/1200 | faireval-069 ec order=0 scores=None tokens=605
+lightning-30b 682/1200 | faireval-068 mec order=1 scores=None tokens=998
+lightning-30b 683/1200 | faireval-069 mec order=0 scores=None tokens=382
+lightning-30b 687/1200 | faireval-069 ec order=1 scores=None tokens=462
+lightning-30b 690/1200 | faireval-070 vanilla order=0 scores=[10.0, 4.0] tokens=226
+lightning-30b 692/1200 | faireval-070 ec order=0 scores=None tokens=407
+lightning-30b 700/1200 | faireval-071 vanilla order=0 scores=[7.0, 8.0] tokens=217
+lightning-30b 701/1200 | faireval-071 ec order=0 scores=None tokens=365
+lightning-30b 704/1200 | faireval-071 mec order=0 scores=None tokens=316
+lightning-30b 705/1200 | faireval-071 mec order=0 scores=None tokens=288
+lightning-30b 710/1200 | faireval-071 mec order=1 scores=[6.0, 9.0] tokens=406
+lightning-30b 712/1200 | faireval-072 ec order=0 scores=None tokens=459
+lightning-30b 720/1200 | faireval-073 vanilla order=0 scores=[7.0, 8.0] tokens=253
+lightning-30b 730/1200 | faireval-073 mec order=1 scores=[7.0, 8.0] tokens=420
+lightning-30b 740/1200 | faireval-074 mec order=1 scores=None tokens=459
+lightning-30b 744/1200 | faireval-075 mec order=0 scores=None tokens=405
+lightning-30b 750/1200 | faireval-075 mec order=1 scores=[8.0, 6.0] tokens=337
+lightning-30b 753/1200 | faireval-076 ec order=0 scores=None tokens=1024
+lightning-30b 760/1200 | faireval-077 vanilla order=0 scores=[7.0, 8.0] tokens=340
+lightning-30b 770/1200 | faireval-077 mec order=1 scores=[8.0, 6.0] tokens=670
+lightning-30b 780/1200 | faireval-078 mec order=1 scores=[5.0, 4.0] tokens=503
+lightning-30b 786/1200 | faireval-079 mec order=0 scores=None tokens=605
+lightning-30b 790/1200 | faireval-080 vanilla order=0 scores=[5.0, 7.0] tokens=216
+lightning-30b 791/1200 | faireval-079 mec order=1 scores=None tokens=449
+lightning-30b 800/1200 | faireval-080 mec order=1 scores=[3.0, 9.0] tokens=408
+lightning-30b 810/1200 | mtbench-141 mec order=1 scores=[8.0, 6.0] tokens=536
+lightning-30b 815/1200 | mtbench-139 mec order=0 scores=None tokens=497
+lightning-30b 817/1200 | mtbench-139 ec order=1 scores=None tokens=1024
+lightning-30b 820/1200 | mtbench-139 mec order=1 scores=None tokens=490
+lightning-30b 824/1200 | mtbench-154 mec order=0 scores=None tokens=621
+lightning-30b 830/1200 | mtbench-96 ec order=0 scores=[6.0, 8.0] tokens=394
+lightning-30b 840/1200 | mtbench-114 vanilla order=0 scores=[1.0, 10.0] tokens=186
+lightning-30b 842/1200 | mtbench-114 ec order=0 scores=None tokens=316
+lightning-30b 845/1200 | mtbench-114 mec order=0 scores=None tokens=1024
+lightning-30b 847/1200 | mtbench-114 ec order=1 scores=None tokens=1024
+lightning-30b 850/1200 | mtbench-114 mec order=1 scores=None tokens=1024
+lightning-30b 851/1200 | mtbench-114 mec order=1 scores=None tokens=1024
+lightning-30b 854/1200 | mtbench-140 mec order=0 scores=None tokens=1024
+lightning-30b 860/1200 | mtbench-132 vanilla order=0 scores=[5.0, 8.0] tokens=97
+lightning-30b 870/1200 | mtbench-132 mec order=1 scores=[10.0, 10.0] tokens=170
+lightning-30b 880/1200 | mtbench-102 mec order=1 scores=[2.0, 9.0] tokens=271
+lightning-30b 883/1200 | mtbench-156 mec order=0 scores=None tokens=340
+lightning-30b 890/1200 | mtbench-156 mec order=1 scores=[4.0, 8.0] tokens=366
+lightning-30b 891/1200 | mtbench-113 ec order=0 scores=None tokens=1024
+lightning-30b 896/1200 | mtbench-113 mec order=0 scores=None tokens=1024
+lightning-30b 897/1200 | mtbench-113 ec order=1 scores=None tokens=1024
+lightning-30b 900/1200 | mtbench-144 vanilla order=0 scores=[8.0, 6.0] tokens=235
+lightning-30b 901/1200 | mtbench-113 mec order=1 scores=None tokens=1024
+lightning-30b 910/1200 | mtbench-144 mec order=1 scores=None tokens=309
+lightning-30b 920/1200 | mtbench-87 mec order=1 scores=[8.0, 6.0] tokens=438
+lightning-30b 930/1200 | mtbench-145 vanilla order=0 scores=[2.0, 8.0] tokens=234
+lightning-30b 940/1200 | mtbench-116 vanilla order=0 scores=[8.0, 2.0] tokens=168
+lightning-30b 941/1200 | mtbench-116 ec order=0 scores=None tokens=287
+lightning-30b 947/1200 | mtbench-116 ec order=1 scores=None tokens=350
+lightning-30b 950/1200 | mtbench-116 mec order=1 scores=None tokens=364
+lightning-30b 955/1200 | mtbench-158 ec order=1 scores=None tokens=415
+lightning-30b 960/1200 | mtbench-158 mec order=1 scores=[5.0, 9.0] tokens=480
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "./calibration/__main__.py", line 45, in <module>
+    main()
+  File "./calibration/__main__.py", line 32, in main
+    run(config, args.output, args.models, args.limit)
+  File "./calibration/experiment.py", line 96, in run
+    return record
+
+  File "<python>/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "<python>/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./calibration/experiment.py", line 78, in collect
+    print(f"{model['name']}: {done}/{total} cached; {len(missing)} remaining", flush=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./calibration/backend.py", line 72, in generate
+    finish_reason=choice.get('finish_reason'),
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: NIM failed after 5 attempts (HTTP 429, HTTP 429, HTTP 429, HTTP 429, HTTP 429); rerun to resume.

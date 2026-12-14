@@ -14,13 +14,8 @@ __pycache__/
 docs/
 report/
 reports/
-*.tex
-*.pdf
+models/
 *.zip
 *.log
-vendor/
-data/raw/
-data/faireval.jsonl
-results/pilot*/
-
-results/fresh*/
+!results/full-run.log
+!results/remaining-run.log

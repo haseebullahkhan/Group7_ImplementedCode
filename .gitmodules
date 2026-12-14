@@ -1,0 +1,4 @@
+[submodule "vendor/FairEval"]
+	path = vendor/FairEval
+	url = https://github.com/i-Eval/FairEval.git
+	ignore = untracked

@@ -1,0 +1,10 @@
+{
+  "config_sha256": "38bb8864ab26935bcc471b38ec7f92295ef57df4f475816a5d028b4e8a790127",
+  "dataset_sha256": "14a1b7af5d583c129a33955f9dfb3f05286447ff07bcd91eec46fe7fb34aa56b",
+  "pair_ids": [
+    "faireval-001",
+    "faireval-002"
+  ],
+  "started_or_resumed_utc": "2026-11-24T04:15:24.418186+00:00",
+  "scope": "pilot"
+}

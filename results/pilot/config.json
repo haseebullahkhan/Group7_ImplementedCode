@@ -1,0 +1,56 @@
+{
+  "seed": 5316,
+  "backend": "nim",
+  "base_url": "https://integrate.api.nvidia.com/v1",
+  "models": [
+    {
+      "name": "bolt-8b",
+      "id": "nvidia/nemotron-3.5-bolt-e4b",
+      "parameters_b": 8,
+      "effective_parameters_b": 4,
+      "architecture": "Gemma 4 E4B",
+      "model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b/modelcard"
+    },
+    {
+      "name": "lightning-30b",
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "parameters_b": 30,
+      "active_parameters_b": 3,
+      "architecture": "Mamba-Transformer hybrid MoE",
+      "model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-lightning-30b-a3b/modelcard"
+    },
+    {
+      "name": "super-120b",
+      "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "parameters_b": 120,
+      "active_parameters_b": 12,
+      "architecture": "Mamba-Transformer hybrid MoE VLM; text-only inputs",
+      "model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard"
+    }
+  ],
+  "datasets": [
+    "faireval",
+    "mtbench"
+  ],
+  "max_tokens": 512,
+  "mec_samples": 3,
+  "mec_temperature": 1.0,
+  "thresholds": [
+    -1,
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    3,
+    4,
+    6,
+    9
+  ],
+  "accuracy_tolerance": 0.025,
+  "workers": 4,
+  "requests_per_minute": 36,
+  "max_attempts": 5,
+  "bootstrap_samples": 2000,
+  "enable_thinking": false
+}

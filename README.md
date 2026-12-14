@@ -1,4 +1,6 @@
-# Confidence-gated calibration of LLM judges
+# CS5316 Project
+
+## Confidence-gated calibration of LLM judges
 
 When does a second review change the winner? This project compares two answers in one order, then swaps them if the first review gives them similar scores. The aim is to keep the human agreement of balanced position calibration (BPC) while using fewer judge generations.
 
@@ -18,7 +20,7 @@ Bolt and Lightning matched BPC accuracy on FairEval. Their verdicts also changed
 
 ## Reproduce a judgment
 
-Use Python 3.12 and Git. The first setup downloads the benchmark sources from GitHub and Hugging Face. Replaying the saved reviews requires no NVIDIA account.
+Use Python 3.12 and Git. The processed datasets and MT-Bench source are included. Clone with `--recurse-submodules` to include FairEval, or let the preparation script fetch the pinned checkout from GitHub. Replaying the saved reviews requires no NVIDIA account.
 
 ```sh
 python3 -m venv .venv
@@ -75,8 +77,15 @@ python -m calibration analyze --output results/fresh
 
 The full collection requests 3,600 generations before retries. Repeat the run command to resume. The [configuration](configs/experiment.json) sets a shared rate of 20 requests per minute within a 40 RPM account limit. Hosted outputs can change over time. Use a separate output directory to preserve the archived experiment.
 
+## Additional project files
+
+- `results/pilot/` and `results/pilot-1024/` record the output-length pilots. Only `results/main/` contributes to the main tables.
+- `results/nim_catalog.json` and the collection logs document the original run. Local paths in tracebacks are abbreviated.
+- `scripts/check_nim.py` and `scripts/probe_endpoints.py` send live requests to check endpoint access.
+- `scripts/build_report.py` and `scripts/fetch_report_template.py` are coursework utilities. The intermediate report builder requires a local template outside this repository. Neither script is needed to reproduce the analysis.
+
 ## Sources
 
-The prompts and baseline procedures follow [Wang et al. (ACL 2024)](https://aclanthology.org/2024.acl-long.511/). We implemented the evaluation loop in Python to support conditional requests and cached replay. The setup script fetches [FairEval](https://github.com/i-Eval/FairEval/tree/453c117a69159fd7b7de2f4e0519bac57bee21f4) locally. The upstream checkout is excluded from this repository.
+The prompts and baseline procedures follow [Wang et al. (ACL 2024)](https://aclanthology.org/2024.acl-long.511/). We implemented the evaluation loop in Python to support conditional requests and cached replay. The setup script fetches [FairEval](https://github.com/i-Eval/FairEval/tree/453c117a69159fd7b7de2f4e0519bac57bee21f4) locally. The upstream repository is linked as a pinned Git submodule.
 
 The processed transfer subset derives from [LMSYS MT-Bench human judgments](https://huggingface.co/datasets/lmsys/mt_bench_human_judgments) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We normalized answer identities, grouped first-turn votes, merged both-bad with ties and sampled one majority-labeled pair per question.
