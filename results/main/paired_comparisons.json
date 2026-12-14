@@ -1,0 +1,146 @@
+[
+  {
+    "model": "bolt-8b",
+    "parameters_b": 8,
+    "dataset": "faireval",
+    "split": "test",
+    "comparison": "gated-minus-bpc",
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "bolt-8b",
+    "parameters_b": 8,
+    "dataset": "faireval",
+    "split": "test",
+    "comparison": "gated-minus-random",
+    "difference": -0.017857142857142856,
+    "ci95": [
+      -0.05357142857142857,
+      0.0
+    ]
+  },
+  {
+    "model": "bolt-8b",
+    "parameters_b": 8,
+    "dataset": "mtbench",
+    "split": "test",
+    "comparison": "gated-minus-bpc",
+    "difference": -0.025,
+    "ci95": [
+      -0.075,
+      0.0
+    ]
+  },
+  {
+    "model": "bolt-8b",
+    "parameters_b": 8,
+    "dataset": "mtbench",
+    "split": "test",
+    "comparison": "gated-minus-random",
+    "difference": 0.025,
+    "ci95": [
+      0.0,
+      0.075
+    ]
+  },
+  {
+    "model": "lightning-30b",
+    "parameters_b": 30,
+    "dataset": "faireval",
+    "split": "test",
+    "comparison": "gated-minus-bpc",
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "lightning-30b",
+    "parameters_b": 30,
+    "dataset": "faireval",
+    "split": "test",
+    "comparison": "gated-minus-random",
+    "difference": 0.017857142857142856,
+    "ci95": [
+      -0.03571428571428571,
+      0.08928571428571429
+    ]
+  },
+  {
+    "model": "lightning-30b",
+    "parameters_b": 30,
+    "dataset": "mtbench",
+    "split": "test",
+    "comparison": "gated-minus-bpc",
+    "difference": 0.025,
+    "ci95": [
+      0.0,
+      0.075
+    ]
+  },
+  {
+    "model": "lightning-30b",
+    "parameters_b": 30,
+    "dataset": "mtbench",
+    "split": "test",
+    "comparison": "gated-minus-random",
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "super-120b",
+    "parameters_b": 120,
+    "dataset": "faireval",
+    "split": "test",
+    "comparison": "gated-minus-bpc",
+    "difference": -0.03571428571428571,
+    "ci95": [
+      -0.14285714285714285,
+      0.07142857142857142
+    ]
+  },
+  {
+    "model": "super-120b",
+    "parameters_b": 120,
+    "dataset": "faireval",
+    "split": "test",
+    "comparison": "gated-minus-random",
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "super-120b",
+    "parameters_b": 120,
+    "dataset": "mtbench",
+    "split": "test",
+    "comparison": "gated-minus-bpc",
+    "difference": 0.0,
+    "ci95": [
+      -0.075,
+      0.075
+    ]
+  },
+  {
+    "model": "super-120b",
+    "parameters_b": 120,
+    "dataset": "mtbench",
+    "split": "test",
+    "comparison": "gated-minus-random",
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  }
+]

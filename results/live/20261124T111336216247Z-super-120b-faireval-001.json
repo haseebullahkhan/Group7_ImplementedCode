@@ -1,0 +1,52 @@
+{
+  "decision": {
+    "prediction": "tie",
+    "scores": [
+      8.0,
+      8.0
+    ],
+    "calls": 1,
+    "prompt_tokens": 765,
+    "completion_tokens": 190,
+    "seconds": 8.478048165794462,
+    "attempts": 1,
+    "used_keys": [
+      [
+        "ec",
+        1,
+        0
+      ]
+    ]
+  },
+  "reviews": [
+    {
+      "order": 1,
+      "text": "Evaluation evidence: Both assistants provide helpful, relevant, and accurate advice for improving time management skills. Assistant 1 offers seven well-structured tips covering goal-setting, planning, task breakdown, distraction elimination, self-discipline, breaks, and progress review. Assistant 2 also provides seven solid tips, including scheduling, realistic goals, minimizing distractions, breaks, saying no, delegation, and self-care. Both responses are clear, practical, and easy to follow. Assistant 1 is slightly more detailed in its explanations (e.g., defining SMART-like goals, suggesting specific actions like turning off phone notifications or using a timer), while Assistant 2 adds valuable points like delegation and learning to say \"no,\" which Assistant 1 omits. Overall, both are strong responses with minor differences in emphasis and depth; neither contains inaccuracies or irrelevant content.\n\nScore of the Assistant 1: 8\nScore of the Assistant 2: 8",
+      "finish_reason": "stop",
+      "prompt_tokens": 765,
+      "completion_tokens": 190,
+      "seconds": 8.478048165794462,
+      "attempts": 1,
+      "retry_errors": [],
+      "response_id": "chatcmpl-4d710c1c-6683-405b-a4af-7db229ff31cd",
+      "served_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+      "system_fingerprint": null,
+      "scores": [
+        8.0,
+        8.0
+      ]
+    }
+  ],
+  "model": {
+    "name": "super-120b",
+    "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "parameters_b": 120,
+    "active_parameters_b": 12,
+    "architecture": "Mamba-Transformer hybrid MoE VLM; text-only inputs",
+    "model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard"
+  },
+  "pair_id": "faireval-001",
+  "threshold": -1.0,
+  "start_order": 1,
+  "human_label": "a"
+}

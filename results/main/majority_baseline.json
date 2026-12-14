@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "faireval",
+    "split": "test",
+    "selected_on": "faireval-dev",
+    "label": "a",
+    "n": 56,
+    "accuracy": 0.5535714285714286,
+    "accuracy_ci95": [
+      0.42412986131783886,
+      0.676134837487006
+    ],
+    "kappa": 0.0,
+    "coverage": 1.0,
+    "conflict_rate": null,
+    "conflict_n": 0,
+    "calls_per_pair": 0.0,
+    "prompt_tokens_per_pair": 0.0,
+    "completion_tokens_per_pair": 0.0,
+    "replay_seconds_per_pair": 0.0,
+    "attempts_per_pair": 0.0
+  },
+  {
+    "dataset": "mtbench",
+    "split": "test",
+    "selected_on": "faireval-dev",
+    "label": "a",
+    "n": 40,
+    "accuracy": 0.475,
+    "accuracy_ci95": [
+      0.32935229550181694,
+      0.6250289314607027
+    ],
+    "kappa": 0.0,
+    "coverage": 1.0,
+    "conflict_rate": null,
+    "conflict_n": 0,
+    "calls_per_pair": 0.0,
+    "prompt_tokens_per_pair": 0.0,
+    "completion_tokens_per_pair": 0.0,
+    "replay_seconds_per_pair": 0.0,
+    "attempts_per_pair": 0.0
+  }
+]

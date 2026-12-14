@@ -1,0 +1,74 @@
+{
+  "decision": {
+    "prediction": "b",
+    "scores": [
+      8.5,
+      9.0
+    ],
+    "calls": 2,
+    "prompt_tokens": 1530,
+    "completion_tokens": 409,
+    "seconds": 9.435146790929139,
+    "attempts": 2,
+    "used_keys": [
+      [
+        "ec",
+        1,
+        0
+      ],
+      [
+        "ec",
+        0,
+        0
+      ]
+    ]
+  },
+  "reviews": [
+    {
+      "order": 1,
+      "text": "Evaluation evidence: Both Assistant 1 and Assistant 2 provide helpful, relevant, and accurate advice for improving time management skills. They cover similar core strategies such as goal setting, scheduling/planning, minimizing distractions, taking breaks, and reviewing progress. Assistant 1 offers a slightly more structured and actionable list with specific techniques like breaking down large tasks, using timers, and practicing self-discipline, which adds practical depth. Assistant 2 includes valuable points like learning to say \"no,\" delegating tasks, and prioritizing self-care, which Assistant 1 omits. Both responses are well-organized, easy to follow, and appropriately detailed without being overwhelming. Assistant 1 edges slightly ahead due to its more concrete, step-by-step guidance and inclusion of progress review, though Assistant 2 is equally strong and more comprehensive regarding workload management and well-being. Overall, both are high-quality responses.\n\nScore of the Assistant 1: 9\nScore of the Assistant 2: 9",
+      "finish_reason": "stop",
+      "prompt_tokens": 765,
+      "completion_tokens": 201,
+      "seconds": 2.825357458088547,
+      "attempts": 1,
+      "retry_errors": [],
+      "response_id": "chatcmpl-9ca04a85-494c-4a85-97d7-5c52c14d9b4a",
+      "served_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+      "system_fingerprint": null,
+      "scores": [
+        9.0,
+        9.0
+      ]
+    },
+    {
+      "order": 0,
+      "text": "Evaluation evidence: Both Assistant 1 and Assistant 2 provide helpful, relevant, and accurate advice for improving time management skills. They cover similar core strategies such as goal setting, prioritization, minimizing distractions, taking breaks, and self-care/discipline. Assistant 1 offers a concise, well-structured list with practical tips like delegating tasks and learning to say \"no,\" which are particularly useful in professional or collaborative contexts. Assistant 2 provides slightly more depth in certain areas, such as breaking down larger tasks into smaller steps, using a calendar or planner, practicing self-discipline with timers, and regularly reviewing progress to adjust strategies. Both responses are clear, well-organized, and appropriate for a general audience. Assistant 2 edges slightly ahead due to its more detailed guidance on task decomposition, scheduling tools, and progress review, which add practical value for implementation. However, the difference is minor, and both answers are strong.\n\nScore of the Assistant 1: 8\nScore of the Assistant 2: 9",
+      "finish_reason": "stop",
+      "prompt_tokens": 765,
+      "completion_tokens": 208,
+      "seconds": 6.609789332840592,
+      "attempts": 1,
+      "retry_errors": [],
+      "response_id": "chatcmpl-bc8e3e6a-bcfc-4f06-ba6f-c6b388ceeacf",
+      "served_model": "private/nvidia/nemotron-3.5-super-120b-a12b",
+      "system_fingerprint": null,
+      "scores": [
+        8.0,
+        9.0
+      ]
+    }
+  ],
+  "model": {
+    "name": "super-120b",
+    "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "parameters_b": 120,
+    "active_parameters_b": 12,
+    "architecture": "Mamba-Transformer hybrid MoE VLM; text-only inputs",
+    "model_card": "https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b/modelcard"
+  },
+  "pair_id": "faireval-001",
+  "threshold": 9.0,
+  "start_order": 1,
+  "human_label": "a"
+}

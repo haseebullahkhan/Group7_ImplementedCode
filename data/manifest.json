@@ -1,0 +1,25 @@
+{
+  "faireval": {
+    "n": 80,
+    "dev": 24,
+    "test": 56,
+    "commit": "453c117a69159fd7b7de2f4e0519bac57bee21f4",
+    "license": "No license file supplied by upstream; retained for academic reproduction with attribution.",
+    "processed_sha256": "6557716aea582206749cbae2b903c118cc7d62cb39e14af2303d77c59b50ad7c"
+  },
+  "mtbench": {
+    "n": 40,
+    "raw_human_rows": 3355,
+    "revision": "f7d2896d2cc5d80f8b55c2bbc722613555233c25",
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/lmsys/mt_bench_human_judgments/resolve/f7d2896d2cc5d80f8b55c2bbc722613555233c25/data/human-00000-of-00001-25f4910818759289.parquet",
+        "sha256": "4877bc46a40929f4082c3c79593700fb897b1d6c7f4c473032694a01322f5769"
+      }
+    ],
+    "license": "CC-BY-4.0",
+    "selection_seed": 5316,
+    "selection": "40 unique questions; first turn only; strict-majority labels; one random eligible model pair per question.",
+    "processed_sha256": "09314d130e2704b75a0d23fecdc7322accc89e09091ea26ee0fba22575930c16"
+  }
+}

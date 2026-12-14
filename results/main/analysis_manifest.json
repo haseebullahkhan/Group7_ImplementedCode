@@ -1,0 +1,8 @@
+{
+  "config_sha256": "b4dcbafd4d7d7de518a615d94a12d2a20b18425e56c2ddd1b3a036a828a30194",
+  "dataset_sha256": "b872766471092ea3a3e50baef39ee875296a045f7f67ed9b27e18524887442c3",
+  "summary_sha256": "1374240f1ce075ffca38d9633d63f666d580b9738e408b609327a71348fcfa2b",
+  "curves_sha256": "6cf6aff6ae0f11cec4a7c78e4ebb17721127699add8d543fb0eea47f1212bffa",
+  "complete_expected_generations": 3600,
+  "parser_version": 5
+}

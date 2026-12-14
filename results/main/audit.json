@@ -1,0 +1,51 @@
+{
+  "expected_pairs": 120,
+  "models": {
+    "bolt-8b": {
+      "expected": 1200,
+      "saved": 1200,
+      "missing": 0,
+      "invalid_with_current_parser": 0,
+      "invalid_by_finish_reason": {},
+      "prompt_tokens": 917570,
+      "completion_tokens": 226046,
+      "attempts_for_successful_requests": 1300,
+      "first_response_utc": "2026-11-24T04:18:45.106684+00:00",
+      "last_response_utc": "2026-11-24T13:40:44.520934+00:00",
+      "raw_sha256": "fb93c9b98fb961077231e4c208d7589243d8e1cdb427fe9e4395393f1aaf3933"
+    },
+    "lightning-30b": {
+      "expected": 1200,
+      "saved": 1200,
+      "missing": 0,
+      "invalid_with_current_parser": 31,
+      "invalid_by_finish_reason": {
+        "length": 29,
+        "stop": 2
+      },
+      "prompt_tokens": 889460,
+      "completion_tokens": 515814,
+      "attempts_for_successful_requests": 1317,
+      "first_response_utc": "2026-11-24T04:25:30.656598+00:00",
+      "last_response_utc": "2026-11-24T17:07:40.680921+00:00",
+      "raw_sha256": "3517c836653fbaae737a9aee04f7468043050e900208e4c7407535fb2ea5f30d"
+    },
+    "super-120b": {
+      "expected": 1200,
+      "saved": 1200,
+      "missing": 0,
+      "invalid_with_current_parser": 11,
+      "invalid_by_finish_reason": {
+        "stop": 10,
+        "length": 1
+      },
+      "prompt_tokens": 889460,
+      "completion_tokens": 270131,
+      "attempts_for_successful_requests": 1210,
+      "first_response_utc": "2026-11-24T11:01:23.810432+00:00",
+      "last_response_utc": "2026-11-24T16:35:51.137406+00:00",
+      "raw_sha256": "43fae80b7823b8a6fe257a67e4853dcdd651d5d548a2b88f703188e38a3e98dc"
+    }
+  },
+  "complete": true
+}
